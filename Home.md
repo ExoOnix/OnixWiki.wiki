@@ -2,4 +2,4 @@ Welcome to the OnixWiki wiki!
 
 # Pages:
 * Roles and Permissions
-* Page system
+* [Page system](https://github.com/ExoOnix/OnixWiki/wiki/Page-system)
