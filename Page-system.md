@@ -1,0 +1,3 @@
+In OnixWiki, pages are stored in a flat structure without any hierarchical organization. Navigation is limited to search functionality, so it's up to wiki authors to manually create navigation by adding links between pages. The home page is determined by locating a page titled "Home".
+
+OnixWiki uses Editor.js as its page editor, providing a clean, block-based editing experience. Content is structured into blocks such as paragraphs, headers, lists, and images, allowing for flexible formatting and easy content management.
