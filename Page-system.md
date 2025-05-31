@@ -1,3 +1,5 @@
 In OnixWiki, pages are stored in a flat structure without any hierarchical organization. Navigation is limited to search functionality, so it's up to wiki authors to manually create navigation by adding links between pages. To add links, it's recommended to use the /pages/<slug> format (e.g., /pages/my-topic). The home page is determined by locating a page titled "Home".
 
+To create new pages, click the button on the navbar. To edit or delete a page, use the buttons located below the page content. These buttons are only visible if you have the appropriate abilities assigned to you.
+
 OnixWiki uses Editor.js as its page editor, providing a clean, block-based editing experience. Content is structured into blocks such as paragraphs, headers, lists, and images, allowing for flexible formatting and easy content management.
