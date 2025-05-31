@@ -3,7 +3,29 @@
 1. **Abilities** – Fine-grained permissions that control access to specific actions or features. Abilities can be assigned directly to users or through roles.
 2. **Roles** – A collection of abilities grouped together to simplify permission management. Roles can be assigned to users to grant them multiple abilities at once.
 
+## Accessing the Superuser Account
 
+When seeding the database, a default **superadmin** account is created with the following credentials:
+
+```
+Email:    admin@example.com  
+Password: password
+```
+
+This account has full access to all administrative features in the system, allowing you to manage users, roles, and content across the wiki.
+
+### Changing the Admin User
+
+If you'd like to replace the default admin user:
+
+1. **Option 1**: Update the existing user's email and password from the settings panel.
+2. **Option 2**:
+
+   * Create a new user account.
+   * Assign the **superuser** role or the required abilities to the new account.
+   * Log in with the new account and delete the original default user, if desired.
+
+> ⚠️ **Important:** Always ensure at least one user retains superuser or equivalent permissions to avoid being locked out of administrative access.
 ## Admin Panel and Global Permissions
 
 OnixWiki uses a role-based access control system built around **abilities** and **roles**. You can manage permissions via the **admin panel**, accessible by clicking **"Admin"** in the user dropdown menu (only visible if you have the appropriate ability).
